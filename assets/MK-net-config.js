@@ -9,7 +9,7 @@ window.MKNET_CONFIG = {
 
   /* أسماء الملفات داخل مجلد downloads — يجب أن تطابق الاسم الحقيقي حرفياً */
   androidFile: "MK-net.apk",
-  windowsFile: "MK-net.exe",
+  windowsFile: "https://github.com/mohamkhamis209-hub/MK-NET-/releases/download/v1.0.0/MK-net.exe",
   macFile: "MK-net.dmg",  // أو MK-net.pkg
 
   /* غيّر القيمة إلى true لإظهار "قريباً" وتعطيل زر التحميل */
