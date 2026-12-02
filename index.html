@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="MK-NET — Smart Network Manager. اكتشف تطبيقات MK-NET وحمّل النسخة المناسبة لجهازك.">
+  <title>MK-NET | Smart Network Manager</title>
+  <link rel="icon" href="assets/MK-net.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/MK-net.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="MK-NET home"><span class="brand-mark">MK</span><span><b>MK-NET</b><small>SMART NETWORK MANAGER</small></span></a>
+  <nav class="nav" id="nav"><a href="#home" data-i="navHome">الرئيسية</a><a href="#downloads" data-i="navDownloads">التحميلات</a><a href="#updates" data-i="navUpdates">التحديثات</a><a href="#about" data-i="navAbout">عن المطور</a><a href="#contact" data-i="navContact">تواصل معنا</a></nav>
+  <div class="top-actions"><button class="lang-btn" id="langBtn" type="button">EN</button><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button><a class="btn btn-small btn-primary" href="#downloads" data-i="getApp">احصل على التطبيق</a></div>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span><span data-i="eyebrow">منظومة MK-NET الرسمية</span></div>
+    <h1 data-i="heroTitle">اتصال أذكى.<br><em>وتجربة أسهل.</em></h1>
+    <p class="hero-lead" data-i="heroText">اكتشف تطبيقات MK-NET المصممة لتقديم تجربة تقنية عملية وسلسة عبر أجهزتك. اختر نظامك، وتعرّف على النسخة المناسبة لك.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#downloads"><span data-i="explore">استكشف التحميلات</span><b>↙</b></a><a class="btn btn-ghost" href="#about" data-i="learn">تعرّف على MK-NET</a></div>
+    <div class="hero-meta"><span><i>✓</i><span data-i="multi">دعم عدة أنظمة</span></span><span><i>✓</i><span data-i="official">مصدر التحميل الرسمي</span></span></div>
+  </div>
+  <div class="hero-art" aria-label="MK-NET branding">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow"></div>
+    <div class="app-tile"><div class="app-logo">MK<span>.</span></div><strong>MK-NET</strong><small>SMART NETWORK MANAGER</small><div class="tile-line"></div><div class="tile-status"><span></span><span data-i="ready">جاهز للاتصال</span></div></div>
+    <div class="float-chip chip-one">⌘ <span>macOS</span></div><div class="float-chip chip-two">▣ <span>Windows</span></div><div class="float-chip chip-three">◈ <span>Android</span></div>
+  </div>
+</section>
+
+<section class="trust-strip"><div><b>01</b><span data-i="strip1">منصة واحدة</span></div><div><b>04+</b><span data-i="strip2">أنظمة وأجهزة</span></div><div><b>MK</b><span data-i="strip3">تطوير مستمر</span></div></section>
+
+<section class="section downloads-section" id="downloads">
+  <div class="section-head"><div><div class="eyebrow" data-i="downloadEyebrow">مركز التحميل</div><h2 data-i="downloadTitle">اختر نسختك</h2><p data-i="downloadText">حمّل النسخة المتوافقة مع جهازك. ستظهر روابط التحميل عند إضافة ملفات الإصدار إلى مجلد downloads.</p></div>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث عن نظام..." data-i-placeholder="searchPlaceholder"></label>
+  </div>
+  <div class="filter-row"><button class="filter active" data-filter="all" data-i="all">الكل</button><button class="filter" data-filter="mobile" data-i="mobile">موبايل</button><button class="filter" data-filter="desktop" data-i="desktop">كمبيوتر</button><span class="result-count" id="resultCount"></span></div>
+  <div class="download-grid" id="downloadGrid">
+    <article class="download-card" data-name="android أندرويد" data-type="mobile">
+      <div class="card-top"><div class="os-icon android">A</div><span class="platform-tag" data-i="mobileTag">موبايل</span></div><h3>MK-net <span>Android</span></h3><p data-i="androidDesc">نسخة أندرويد بصيغة APK للهواتف والأجهزة اللوحية المتوافقة.</p><div class="specs"><span><small data-i="version">الإصدار</small><b data-version="android">1.0.0</b></span><span><small data-i="format">الصيغة</small><b>APK</b></span><span><small data-i="size">الحجم</small><b data-size="android">—</b></span></div><a class="btn btn-download unavailable" data-download="android" href="downloads/MK-net.apk" download><span data-i="notReady">الملف غير مضاف بعد</span><b>↓</b></a>
+    </article>
+    <article class="download-card" data-name="windows ويندوز" data-type="desktop">
+      <div class="card-top"><div class="os-icon windows">▦</div><span class="platform-tag" data-i="desktopTag">كمبيوتر</span></div><h3>MK-net <span>Windows</span></h3><p data-i="windowsDesc">نسخة ويندوز لأجهزة الكمبيوتر واللابتوب.</p><div class="specs"><span><small data-i="version">الإصدار</small><b data-version="windows">1.0.0</b></span><span><small data-i="format">الصيغة</small><b>EXE</b></span><span><small data-i="size">الحجم</small><b data-size="windows">—</b></span></div><a class="btn btn-download unavailable" data-download="windows" href="downloads/MK-net.exe" download><span data-i="notReady">الملف غير مضاف بعد</span><b>↓</b></a>
+    </article>
+    <article class="download-card" data-name="macos mac ماك" data-type="desktop">
+      <div class="card-top"><div class="os-icon apple">⌘</div><span class="platform-tag" data-i="desktopTag">كمبيوتر</span></div><h3>MK-net <span>macOS</span></h3><p data-i="macDesc">نسخة أجهزة Mac. أضف ملف DMG أو PKG داخل مجلد التحميلات.</p><div class="specs"><span><small data-i="version">الإصدار</small><b data-version="mac">1.0.0</b></span><span><small data-i="format">الصيغة</small><b>DMG / PKG</b></span><span><small data-i="size">الحجم</small><b data-size="mac">—</b></span></div><a class="btn btn-download unavailable" data-download="mac" href="downloads/MK-net.dmg" download><span data-i="notReady">الملف غير مضاف بعد</span><b>↓</b></a>
+    </article>
+    <article class="download-card" data-name="iphone ipad ios ipados آيفون آيباد" data-type="mobile">
+      <div class="card-top"><div class="os-icon apple"></div><span class="platform-tag" data-i="mobileTag">موبايل</span></div><h3>MK-net <span>iPhone & iPad</span></h3><p data-i="iosDesc">نسخة أجهزة Apple عبر App Store أو TestFlight حسب طريقة النشر المتاحة.</p><div class="specs"><span><small data-i="version">الإصدار</small><b data-version="ios">قريباً</b></span><span><small data-i="format">الطريقة</small><b>Store</b></span><span><small data-i="size">الحالة</small><b data-i="planned">قيد التجهيز</b></span></div><a class="btn btn-download unavailable" data-download="ios" href="#" aria-disabled="true"><span data-i="coming">سيتم إضافة الرابط لاحقاً</span><b>↗</b></a>
+    </article>
+  </div>
+  <p class="small-note" data-i="downloadNote">ملاحظة: لا ترفع ملفات iOS كملفات تحميل عادية؛ استخدم رابط App Store أو TestFlight بعد تجهيز التوزيع.</p>
+</section>
+
+<section class="feature-section section">
+  <div class="section-head"><div><div class="eyebrow" data-i="whyEyebrow">لماذا MK-NET؟</div><h2 data-i="whyTitle">كل ما تحتاجه، <em>بتجربة واضحة.</em></h2></div></div>
+  <div class="feature-grid"><div class="feature"><span>01</span><h3 data-i="f1Title">تجربة بسيطة</h3><p data-i="f1Text">واجهة واضحة تساعدك على الوصول لما تحتاجه بدون تعقيد.</p></div><div class="feature"><span>02</span><h3 data-i="f2Title">أكثر من منصة</h3><p data-i="f2Text">مساحة موحدة للتعريف بإصدارات التطبيق على الأنظمة المختلفة.</p></div><div class="feature"><span>03</span><h3 data-i="f3Title">تحديثات واضحة</h3><p data-i="f3Text">تابع سجل الإصدارات واعرف الجديد في كل تحديث.</p></div></div>
+</section>
+
+<section class="updates-section section" id="updates">
+  <div class="updates-panel"><div><div class="eyebrow" data-i="updatesEyebrow">ابقَ على اطلاع</div><h2 data-i="updatesTitle">كل جديد في MK-NET.</h2><p data-i="updatesText">تابع أخبار الإصدارات والتحسينات والإصلاحات من قناة التطوير الرسمية.</p><a class="btn btn-primary" href="https://t.me/+V9FLdzbgs4cyM2Fk" target="_blank" rel="noopener"><span data-i="telegram">قناة تيليجرام للتحديثات</span><b>↗</b></a></div><div class="update-mark">MK<span>/</span>NEWS</div></div>
+  <div class="changelog" id="changelog"><div class="change-item"><span class="change-dot"></span><div><b>MK-NET — <span data-i="firstRelease">سجل التحديثات جاهز</span></b><p data-i="firstReleaseText">سيتم نشر تفاصيل الإصدارات هنا عند إضافتها إلى ملف بيانات الموقع.</p></div><small data-i="soon">قريباً</small></div></div>
+</section>
+
+<section class="about-section section" id="about">
+  <div class="founder-photo"><img src="assets/MK-net-founder.webp" alt="Mohamed Khamis, founder of MK-NET"><div class="photo-caption"><b>Mohamed Khamis</b><span>Founder & Developer</span></div></div>
+  <div class="about-copy"><div class="eyebrow" data-i="founderEyebrow">وراء الفكرة</div><h2 data-i="founderTitle">محمد خميس<br><em>مؤسس ومطور MK-NET</em></h2><p data-i="founderText">محمد خميس مؤسس ومطور MK-NET، شغوف بالتكنولوجيا والبرمجة وبناء الحلول الرقمية. يعمل على تطوير تجربة تقنية تجمع بين الابتكار وسهولة الاستخدام، ويطمح إلى تقديم أدوات وتطبيقات عملية تساعد المستخدمين على الاستفادة من التكنولوجيا بصورة أفضل.</p><div class="founder-sign">Mohamed Khamis <span>— MK-NET</span></div></div>
+</section>
+
+<section class="contact-section section" id="contact"><div><div class="eyebrow" data-i="contactEyebrow">ابقَ قريباً</div><h2 data-i="contactTitle">تابع MK-NET.</h2><p data-i="contactText">للدعم والتحديثات ومتابعة أعمال المطور، تواصل عبر القنوات الرسمية.</p></div><div class="social-links"><a href="https://www.instagram.com/mohamkhamis2009?dlrf=anF4MXlndzR5cHZk" target="_blank" rel="noopener"><span>◎</span>Instagram ↗</a><a href="https://www.tiktok.com/@mohamed.khamis541?_r=1&_t=ZS-9BSkcUgiEWS" target="_blank" rel="noopener"><span>♪</span>TikTok ↗</a><a href="https://www.facebook.com/share/1EBAYZR6Ee/" target="_blank" rel="noopener"><span>f</span>Facebook ↗</a><a href="https://t.me/+V9FLdzbgs4cyM2Fk" target="_blank" rel="noopener"><span>➤</span>Telegram ↗</a></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">MK</span><span><b>MK-NET</b><small>TECHNOLOGY. CONNECTED.</small></span></a><span data-i="copyright">© 2026 MK-NET. جميع الحقوق محفوظة.</span><a href="#home" class="back-top" data-i="backTop">العودة للأعلى ↑</a></footer>
+<script src="assets/MK-net-config.js"></script><script src="assets/MK-net.js"></script>
+</body></html>
