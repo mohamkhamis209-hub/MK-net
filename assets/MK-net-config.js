@@ -1,4 +1,5 @@
-/* إعدادات التحميل — عدّل القيم فقط عند الحاجة */
+
+/* إعدادات التحميل — MK-NET */
 window.MKNET_CONFIG = {
   versions: {
     android: "1.0.0",
@@ -7,16 +8,20 @@ window.MKNET_CONFIG = {
     ios: "قريباً"
   },
 
-  /* أسماء الملفات داخل مجلد downloads — يجب أن تطابق الاسم الحقيقي حرفياً */
+  /* ملفات التحميل */
   androidFile: "MK-net.apk",
-  windowsFile: "https://github.com/mohamkhamis209-hub/MK-NET-/releases/download/v1.0.0/MK-net.exe",
-  macFile: "MK-net.dmg",  // أو MK-net.pkg
 
-  /* غيّر القيمة إلى true لإظهار "قريباً" وتعطيل زر التحميل */
+  /* رابط تحميل Windows الرسمي من GitHub Releases */
+  windowsFile: "https://github.com/mohamkhamis209-hub/MK-NET-/releases/download/v1.0.0/MK-net.exe",
+  windowsSize: "184.47 MB",
+
+  macFile: "MK-net.dmg",
+
+  /* حالة توفر التحميل */
   androidComingSoon: false,
   windowsComingSoon: false,
   macComingSoon: true,
 
-  /* ضع رابط App Store أو TestFlight بعد نشر نسخة iPhone/iPad */
+  /* رابط نسخة iOS عند نشرها */
   iosUrl: ""
 };
