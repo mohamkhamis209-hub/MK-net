@@ -12,7 +12,7 @@ window.MKNET_CONFIG = {
   androidFile: "MK-net.apk",
 
   /* رابط تحميل Windows الرسمي من GitHub Releases */
-  windowsFile: "https://github.com/mohamkhamis209-hub/MK-NET-/releases/download/v1.0.0/MK-net.exe",
+  windowsFile: "https://github.com/mohamkhamis209-hub/MK-NET-/releases/download/v1.1.0/MK-net-Setup.1.1.0.free.exe",
   windowsSize: "184.47 MB",
 
   macFile: "MK-net.dmg",
